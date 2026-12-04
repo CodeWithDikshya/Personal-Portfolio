@@ -67,7 +67,6 @@
             el.setAttribute('data-anim', i % 2 ? 'right' : 'left');
         });
         document.querySelectorAll('.certificate-card').forEach(el => el.setAttribute('data-anim', 'zoom'));
-        document.querySelectorAll('.portfolio-card').forEach(el => el.setAttribute('data-anim', 'flip'));
 
         const contactForm = document.querySelector('.contact-form');
         const contactInfo = document.querySelector('.contact-info');
@@ -203,7 +202,7 @@
        Cards: 3D tilt with glare
     ----------------------------------------- */
     function initCardTilt() {
-        const cards = document.querySelectorAll('.portfolio-card, .certificate-card, .timeline-item, .contact-info, .about-intro, .about-point');
+        const cards = document.querySelectorAll('.certificate-card, .timeline-item, .contact-info, .about-intro, .about-point');
         const maxTilt = 5;
 
         cards.forEach(card => {

@@ -307,7 +307,7 @@ function initProjectFilters() {
                 const category = card.getAttribute('data-category') || '';
                 if (filterValue === 'all' || category.includes(filterValue)) {
                     card.classList.remove('hide');
-                    card.style.display = 'flex';
+                    card.style.display = '';
                 } else {
                     card.classList.add('hide');
                     card.style.display = 'none';
@@ -419,6 +419,7 @@ function initStatCounters() {
                     const target = parseInt(targetStr, 10);
                     if (isNaN(target)) return;
 
+                    const suffix = stat.getAttribute('data-suffix') || '';
                     let count = 0;
                     const duration = 1200;
                     const step = Math.ceil(target / (duration / 30));
@@ -428,11 +429,9 @@ function initStatCounters() {
                         if (count >= target) {
                             count = target;
                             clearInterval(timer);
-                            if (targetStr.includes('%')) stat.textContent = target + '%';
-                            else if (stat.textContent.includes('+')) stat.textContent = target + '+';
+                            stat.textContent = target + suffix;
                         } else {
-                            if (targetStr.includes('%')) stat.textContent = count + '%';
-                            else stat.textContent = count + '+';
+                            stat.textContent = count + suffix;
                         }
                     }, 30);
                 });

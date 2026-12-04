@@ -538,7 +538,7 @@ html:not(.is-loading) .code-line {
 }
 
 @keyframes card-filter-in {
-    from { opacity: 0; transform: translateY(30px) scale(0.95); }
+    from { opacity: 0; transform: translateY(16px); }
     to   { opacity: 1; transform: none; }
 }
 
@@ -763,3 +763,8 @@ html:not(.is-loading) .code-line {
         transform: scaleY(1);
     }
 }
+
+/* Project cards: a plain, calm lift-in instead of the 3D flip */
+.portfolio-card[data-reveal] { transform: translate3d(0, 24px, 0); filter: none; }
+.portfolio-card[data-reveal].revealed { transform: none; }
+.portfolio-card .tags span { animation: none !important; }
