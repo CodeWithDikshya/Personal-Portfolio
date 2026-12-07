@@ -3435,3 +3435,29 @@ button {
 }
 
 .service-list li { margin: 0; }
+
+/* Project dates (in the kicker line) */
+.project-date {
+    margin-left: auto;
+    color: var(--muted);
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+}
+
+/* Education (under the experience timeline) */
+.education-block {
+    margin-top: 56px;
+}
+
+.education-title {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    color: var(--text);
+    margin-bottom: 20px;
+}
+
+/* Let the three hero buttons wrap on small screens */
+.hero-btns {
+    flex-wrap: wrap;
+}
